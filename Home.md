@@ -26,3 +26,5 @@ Bold is a Object Relation Mapping (ORM) framework with the goal to raise abstrac
 **Member** Abstraction of attribute, singlelink and multilink. So boldobject have a list of members.
 
 **Derived member** When a member is derived the value is calculated and result is only i  memory. This can be done either in OCL or Delphi code.
+
+**Boldid** All boldobjects have a boldid. This is a unique integer to identify the boldobject.
