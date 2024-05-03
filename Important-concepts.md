@@ -17,7 +17,7 @@ Bold is a Object Relation Mapping (ORM) framework with the goal to raise abstrac
 
 **Singlelink** A one to one relation between two classes.
 
-**Multilink** Either many to one or many to many relation between two classes.
+**Multilink** Either many to one or many to many relation between two classes. In case of many to many an association class is required.
 
 **Member** Abstraction of attribute, singlelink and multilink. So boldobject have a list of members.
 
