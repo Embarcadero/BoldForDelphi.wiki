@@ -11,7 +11,7 @@ Bold is a Object Relation Mapping (ORM) framework with the goal to raise abstrac
 
 **Class** When persistant it is mapped to table in database. Can also be transient only in memory.
 
-**Boldobject** An instance of a class. This is mapped to a row in database. If inheritance is used several rows might be used.
+**Boldobject** An instance of a class. This is mapped to a row in database. If inheritance is used several rows might be used from several tables.
 
 **Attribute** A simple datatype in class string, integer, float or Datetime.
 
