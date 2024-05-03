@@ -1,6 +1,6 @@
 Bold is a Object Relation Mapping (ORM) framework with the goal to raise abstraction level for developers with shorter time to a executable application. Focused on business applications connected to a database. It use Model Driven Development (MDD). This means a model is the starting point and should contain the business rules.
 
-## # Key features
+## Key features
 * Hide database from application.
 * Read and write data as objects.
 * Use Object Constraint Language (OCL) to fetch data.
